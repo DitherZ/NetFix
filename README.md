@@ -45,6 +45,7 @@ sudo bash netfix.sh
   ```bash
 netfix
 ```
+![ksnip_20250321-090914](https://github.com/user-attachments/assets/28bba6f9-3565-4ebb-9087-191f149e9e91)
 
 ---
 
